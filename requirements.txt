@@ -1,0 +1,15 @@
+# Core Deep Learning
+torch>=2.0.0
+torchvision>=0.15.0
+
+# Image Processing & Scientific Computing
+numpy>=1.24.0
+Pillow>=10.0.0
+opencv-python>=4.8.0
+
+# Visualization & Progress Tracking
+matplotlib>=3.7.0
+tqdm>=4.65.0
+
+# Interactive Live Demo (includes native gr.ImageSlider)
+gradio>=4.20.0

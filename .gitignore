@@ -1,0 +1,48 @@
+# Python bytecode & caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Dataset files & archives (preserve root folder via .gitkeep)
+dataset/*
+!dataset/.gitkeep
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.rar
+*.7z
+
+# Model checkpoints & weights (preserve root folder via .gitkeep)
+checkpoints/*
+!checkpoints/.gitkeep
+*.pth
+*.pt
+*.ckpt
+*.onnx
+
+# Training / evaluation outputs & experiment logs
+outputs/*
+!outputs/.gitkeep
+runs/
+wandb/
+
+# Gradio & Jupyter artifacts
+.gradio/
+flagged/
+.ipynb_checkpoints/
+
+# IDE & OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
